@@ -1,0 +1,173 @@
+{
+  "siteConfig": {
+    "companyName": "Utopixel Studio",
+    "tagline": "Independent studio crafting original apps and games.",
+    "heroEyebrow": "INDEPENDENT APPS & GAMES STUDIO",
+    "heroTitle": "We craft original apps and games with quiet precision.",
+    "heroSubtitle": "Utopixel Studio is a newly launched independent developer dedicated to building our own focused utilities, creative applications, and tactile indie games—shipped directly to players and users with zero bloat.",
+    "heroPrimaryCtaLabel": "Explore Releases",
+    "heroSecondaryCtaLabel": "Follow & Contact",
+    "aboutHeading": "Independent by choice. Built for players and makers.",
+    "aboutBody": "We don't take client commissions or agency briefs. Instead, Utopixel Studio invests all of its energy into designing, engineering, and maintaining our own catalog of software and interactive worlds—guided by Bauhaus clarity, snappy performance, and enduring craft.",
+    "services": [
+      {
+        "id": "svc-01",
+        "number": "01",
+        "title": "Focused Applications",
+        "description": "Lightweight desktop and web utilities designed for daily calm, speed, and keyboard-first workflows."
+      },
+      {
+        "id": "svc-02",
+        "number": "02",
+        "title": "Original Indie Games",
+        "description": "Small-scope, high-craft puzzle, strategy, and systemic games built around crisp rules and tactile feedback."
+      },
+      {
+        "id": "svc-03",
+        "number": "03",
+        "title": "In-House Tools & Engines",
+        "description": "Reusable UI systems, level editors, and lightweight pipelines that keep our releases fast, reliable, and self-contained."
+      }
+    ],
+    "contactEmail": "hello@utopixel.studio",
+    "location": "Jakarta & Remote Worldwide",
+    "availability": "Independent Releases · 2026–2027",
+    "socials": {
+      "github": "https://github.com/utopixel-studio",
+      "linkedin": "https://linkedin.com/company/utopixel-studio",
+      "instagram": "https://instagram.com/utopixel.studio",
+      "dribbble": "https://dribbble.com/utopixel-studio"
+    },
+    "footerNote": "© 2026 Utopixel Studio. Independent apps & games."
+  },
+  "projects": [
+    {
+      "id": "proj-monolith-01",
+      "slug": "monolith-tactics",
+      "title": "Monolith Tactics",
+      "client": "PC / Web · v1.0",
+      "category": "Indie Game",
+      "year": "2026",
+      "date": "2026-10-18",
+      "summary": "A minimalist turn-based geometric tactics game played on an 8×8 architectural board where positioning and line-of-sight decide every move.",
+      "description": "## About the Game\n\n**Monolith Tactics** is Utopixel Studio's debut tactical puzzle-strategy release. Built around pure geometric rules, each match takes under ten minutes while rewarding deep spatial foresight.\n\n### Core Mechanics\n\n- **Architectural 8×8 Grid:** Push, rotate, and anchor monolith pillars to reshape corridors mid-battle.\n- **Zero RNG Combat:** Every interaction is deterministic, readable at a glance, and reversible during planning.\n- **36 Handcrafted Trials + Daily Skirmish:** Designed for quick daily play in the browser or standalone desktop builds.\n\n### Built In-House\n\nEngineered from scratch in TypeScript and HTML5 Canvas with custom Web Audio synth cues and instant 60fps state replay.\n\n> \"Every tile, sound cue, and border line communicates game state without a single cluttered tooltip.\"",
+      "tags": [
+        "Turn-Based",
+        "Puzzle Strategy",
+        "TypeScript",
+        "Canvas"
+      ],
+      "coverImage": "/images/project-monolith.svg",
+      "liveUrl": "https://example.com/monolith-tactics",
+      "featured": true,
+      "published": true,
+      "createdAt": "2026-10-18T09:00:00.000Z",
+      "updatedAt": "2026-10-18T09:00:00.000Z"
+    },
+    {
+      "id": "proj-papergrid-02",
+      "slug": "papergrid-notes",
+      "title": "Papergrid Notes",
+      "client": "Web & Desktop · v1.2",
+      "category": "Application",
+      "year": "2026",
+      "date": "2026-09-04",
+      "summary": "A calm, local-first Markdown workspace and visual outliner built on Swiss grid typography for writers, engineers, and game designers.",
+      "description": "## Why We Built Papergrid\n\nMost note-taking tools bury simple writing beneath bloated AI popups, slow sync spinners, and cluttered toolbars. **Papergrid Notes** strips the writing surface back to crisp paper, monospace metadata, and instant keyboard navigation.\n\n### Key Capabilities\n\n1. **100% Local-First Markdown:** Your notes stay as clean `.md` files on disk—portable, searchable, and fast.\n2. **Split Grid Outliner:** Pin reference cards, design docs, and checklists side by side on a clean 1px grid.\n3. **Command Palette Everything:** Navigate, tag, and export without lifting your hands from the keyboard.",
+      "tags": [
+        "Productivity",
+        "Local-First",
+        "Markdown",
+        "Next.js"
+      ],
+      "coverImage": "/images/project-kinetik.svg",
+      "liveUrl": "https://example.com/papergrid-notes",
+      "featured": true,
+      "published": true,
+      "createdAt": "2026-09-04T11:30:00.000Z",
+      "updatedAt": "2026-09-04T11:30:00.000Z"
+    },
+    {
+      "id": "proj-solstice-03",
+      "slug": "solstice-synth",
+      "title": "Solstice Synth",
+      "client": "Web Audio · Beta",
+      "category": "Creative App",
+      "year": "2026",
+      "date": "2026-07-22",
+      "summary": "A browser-based modular ambient synthesizer and loop sketchpad created for indie game audio prototyping and deep-focus sessions.",
+      "description": "## Sketching Sound in the Browser\n\n**Solstice Synth** started as an internal Utopixel tool to prototype atmospheric soundscapes and UI chimes for our games—and grew into a standalone creative web app anyone can open and play immediately.\n\n### Audio Architecture\n\n- **Four-Voice Modular Rack:** Dual wavetable oscillators, warm tape delay, resonant filter, and Euclidean step sequencer.\n- **Instant Preset Sharing:** Every patch serializes cleanly into a compact URL or exportable `.wav` loop.\n- **High-Contrast Stage UI:** Designed to remain readable and tactile across desktop monitors and tablets.",
+      "tags": [
+        "Web Audio",
+        "Generative",
+        "Sound Design",
+        "React"
+      ],
+      "coverImage": "/images/project-solstice.svg",
+      "liveUrl": "https://example.com/solstice-synth",
+      "featured": true,
+      "published": true,
+      "createdAt": "2026-07-22T14:15:00.000Z",
+      "updatedAt": "2026-07-22T14:15:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "id": "post-bauhaus-01",
+      "slug": "bauhaus-principles-in-indie-game-ui",
+      "title": "Bauhaus Principles in Indie Game & App Interfaces",
+      "excerpt": "How century-old ideas about geometric proportion, honest materials, and functional hierarchy shape the HUDs and tools we ship at Utopixel Studio.",
+      "content": "Every few years, software and game UI swing between heavy skeuomorphism and invisible minimalism. Yet the interfaces players and daily tool users remember fondly almost always rely on the same foundation laid in Dessau a century ago.\n\n## 1. Honest Digital Materials\n\nThe Bauhaus rejected fake ornamentation glued onto functional objects. In our apps and games, honest materiality means embracing **crisp 1px structural dividers**, readable spatial states, and typography that communicates hierarchy before any animation plays.\n\n> Clarity is not the absence of personality; it is the discipline of letting the core mechanic or tool stand unencumbered.\n\n## 2. One Accent Color With Meaning\n\nWhen nearly everything sits on warm paper (`#F2EFE9`) and clean white (`#FFFFFF`), a single **Bauhaus Cobalt (`#2347D6`)** accent carries immediate gameplay and interaction weight. Whether it marks an active unit tile in *Monolith Tactics* or the focused pane in *Papergrid Notes*, users never guess where attention belongs.\n\n### Our Release Checklist\n\n- **Constrain the palette:** One neutral canvas, one elevated surface, one ink, one muted metadata tone, and one decisive action color.\n- **Expose the grid:** Use subtle hairlines (`#DDD8CE`) to organize status panels without heavy drop shadows.\n- **Respect input speed:** Keep controls snappy, predictable, and keyboard-friendly.",
+      "coverImage": "/images/blog-bauhaus.svg",
+      "author": "Dicky Pratama",
+      "tags": [
+        "Game UI",
+        "Bauhaus",
+        "Devlog"
+      ],
+      "publishedAt": "2026-11-12",
+      "readingTime": "4 min read",
+      "published": true,
+      "createdAt": "2026-11-12T08:00:00.000Z",
+      "updatedAt": "2026-11-12T08:00:00.000Z"
+    },
+    {
+      "id": "post-independent-02",
+      "slug": "why-we-build-our-own-products-independently",
+      "title": "Why Utopixel Studio Only Builds Original Apps & Games",
+      "excerpt": "Instead of taking client work or agency retainers, we focus 100% of our studio time on shipping and refining our own software and games.",
+      "content": "When we launched **Utopixel Studio**, the first question people asked was whether we were open for freelance websites or contract game porting. Our answer was simple: **no**.\n\n## Choosing Product Ownership Over Client Services\n\nClient work optimizes for short-term handoffs. Building your own apps and games optimizes for long-term craft. By not splitting attention across external briefs, every hour we invest compounds inside our own ecosystem:\n\n1. **Shared Internal Foundations:** Audio tools built for a game become standalone creative apps like *Solstice Synth*.\n2. **Direct Relationship With Users:** Feedback goes straight from players and note-takers into the next release.\n3. **Sustainable Small Scope:** Tighter, self-contained products stay fast, maintainable, and fun to build.\n\n```ts\n// Our studio loop: prototype -> playtest -> refine -> ship\nconst releaseCycle = [\"sketch\", \"internal-playtest\", \"polish\", \"ship\"] as const;\n```\n\nWe would rather ship three enduring, well-tended releases of our own than thirty rushed deliverables for someone else.",
+      "coverImage": "/images/blog-flatfile.svg",
+      "author": "Utopixel Team",
+      "tags": [
+        "Indie Studio",
+        "Philosophy",
+        "Devlog"
+      ],
+      "publishedAt": "2026-10-28",
+      "readingTime": "3 min read",
+      "published": true,
+      "createdAt": "2026-10-28T10:20:00.000Z",
+      "updatedAt": "2026-10-28T10:20:00.000Z"
+    },
+    {
+      "id": "post-tactile-03",
+      "slug": "designing-tactile-feedback-for-small-scope-games",
+      "title": "Designing Tactile Feedback in Small-Scope Games",
+      "excerpt": "Notes from building Monolith Tactics: how micro-timing, synthesized audio clicks, and crisp visual states make minimalist games feel alive.",
+      "content": "A turn-based puzzle game doesn't need photorealistic shaders to feel physical. In *Monolith Tactics*, almost every piece is a flat geometric silhouette—yet players consistently describe moving a stone pillar as feeling surprisingly heavy.\n\n## Three Rules We Used in Monolith Tactics\n\n- **Anticipation & Settle:** Even a 90ms ease-out curve with a subtle 2px overshoot gives a digital tile physical mass.\n- **Synthesized Audio Over Stock SFX:** Generating crisp low-pass clicks in Web Audio keeps bundle size tiny and lets pitch shift dynamically with combo chains.\n- **Clear Undo States:** Tactical experimentation thrives when undoing a move is instant and frictionless.\n\nSmall-scope indie games succeed when every single interaction—down to hovering a menu button—receives the same care as the main game loop.",
+      "coverImage": "/images/blog-typography.svg",
+      "author": "Nadia Kusuma",
+      "tags": [
+        "Game Design",
+        "Audio",
+        "Craft"
+      ],
+      "publishedAt": "2026-10-05",
+      "readingTime": "3 min read",
+      "published": true,
+      "createdAt": "2026-10-05T07:45:00.000Z",
+      "updatedAt": "2026-10-05T07:45:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <rect width="1200" height="675" fill="#F2EFE9" />
+  <rect x="48" y="48" width="1104" height="579" fill="#FFFFFF" stroke="#DDD8CE" stroke-width="2" />
+  <circle cx="330" cy="338" r="190" fill="#2347D6" />
+  <rect x="520" y="148" width="190" height="380" fill="#18181A" />
+  <path d="M710 148H900V338H710V148Z" fill="#F2EFE9" stroke="#18181A" stroke-width="2" />
+  <circle cx="805" cy="433" r="95" fill="#18181A" />
+  <rect x="781" y="219" width="48" height="48" fill="#2347D6" />
+  <text x="96" y="112" fill="#8C8982" font-family="monospace" font-size="20" letter-spacing="4">ESSAY 01 / BAUHAUS SYSTEMS</text>
+</svg>

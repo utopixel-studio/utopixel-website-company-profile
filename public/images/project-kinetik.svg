@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <rect width="1200" height="800" fill="#F2EFE9" />
+  <rect x="64" y="64" width="1072" height="672" fill="#FFFFFF" stroke="#DDD8CE" stroke-width="2" />
+  <!-- Architectural Grid -->
+  <line x1="420" y1="64" x2="420" y2="736" stroke="#DDD8CE" stroke-width="1.5" />
+  <line x1="780" y1="64" x2="780" y2="736" stroke="#DDD8CE" stroke-width="1.5" />
+  <line x1="64" y1="400" x2="1136" y2="400" stroke="#DDD8CE" stroke-width="1.5" />
+  <!-- Bauhaus Composition -->
+  <circle cx="420" cy="400" r="210" fill="#18181A" />
+  <path d="M420 190A210 210 0 0 1 630 400H420V190Z" fill="#2347D6" />
+  <rect x="780" y="160" width="240" height="240" fill="#F2EFE9" stroke="#18181A" stroke-width="2" />
+  <rect x="840" y="220" width="120" height="120" fill="#2347D6" />
+  <rect x="140" y="476" width="200" height="32" fill="#18181A" />
+  <rect x="140" y="528" width="136" height="16" fill="#8C8982" />
+  <circle cx="900" cy="568" r="88" stroke="#18181A" stroke-width="24" />
+  <text x="140" y="140" fill="#8C8982" font-family="monospace" font-size="22" letter-spacing="4">02 / PAPERGRID NOTES</text>
+</svg>

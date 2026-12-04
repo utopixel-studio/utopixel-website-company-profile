@@ -1,26 +1,60 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --color-paper-sand: #F2EFE9;
+  --color-pure-white: #FFFFFF;
+  --color-charcoal-ink: #18181A;
+  --color-warm-stone: #8C8982;
+  --color-bauhaus-cobalt: #2347D6;
+  --color-sandstone-line: #DDD8CE;
+
+  --background: var(--color-paper-sand);
+  --surface: var(--color-pure-white);
+  --foreground: var(--color-charcoal-ink);
+  --muted: var(--color-warm-stone);
+  --accent: var(--color-bauhaus-cobalt);
+  --border: var(--color-sandstone-line);
 }
 
 @theme inline {
+  --color-paper-sand: #F2EFE9;
+  --color-pure-white: #FFFFFF;
+  --color-charcoal-ink: #18181A;
+  --color-warm-stone: #8C8982;
+  --color-bauhaus-cobalt: #2347D6;
+  --color-sandstone-line: #DDD8CE;
+
   --color-background: var(--background);
+  --color-surface: var(--surface);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-border: var(--border);
+
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-space-grotesk), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  background-color: #F2EFE9;
+  color: #18181A;
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+*:focus-visible {
+  outline: 2px solid #2347D6;
+  outline-offset: 2px;
+}
+
+::selection {
+  background-color: #2347D6;
+  color: #FFFFFF;
 }

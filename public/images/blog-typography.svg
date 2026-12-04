@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <rect width="1200" height="675" fill="#F2EFE9" />
+  <rect x="64" y="64" width="1072" height="547" fill="#FFFFFF" stroke="#18181A" stroke-width="2" />
+  <!-- Typographic Ratio Grid -->
+  <line x1="64" y1="220" x2="1136" y2="220" stroke="#DDD8CE" stroke-width="1.5" />
+  <line x1="64" y1="440" x2="1136" y2="440" stroke="#DDD8CE" stroke-width="1.5" />
+  <line x1="560" y1="64" x2="560" y2="611" stroke="#DDD8CE" stroke-width="1.5" />
+  <text x="120" y="365" fill="#18181A" font-family="sans-serif" font-size="180" font-weight="700" letter-spacing="-8">Aa</text>
+  <rect x="640" y="130" width="420" height="48" fill="#18181A" />
+  <rect x="640" y="260" width="320" height="24" fill="#8C8982" />
+  <rect x="640" y="308" width="380" height="24" fill="#8C8982" />
+  <rect x="640" y="356" width="240" height="24" fill="#2347D6" />
+  <rect x="640" y="486" width="84" height="84" fill="#2347D6" />
+  <circle cx="820" cy="528" r="42" fill="#18181A" />
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <rect width="1200" height="800" fill="#18181A" />
+  <rect x="64" y="64" width="1072" height="672" stroke="#8C8982" stroke-opacity="0.35" stroke-width="2" />
+  <!-- Modular Pillars -->
+  <rect x="140" y="160" width="160" height="480" fill="#F2EFE9" />
+  <rect x="340" y="240" width="160" height="400" fill="#2347D6" />
+  <rect x="540" y="160" width="160" height="480" fill="#FFFFFF" />
+  <!-- Geometric Cutouts -->
+  <circle cx="880" cy="340" r="140" fill="#F2EFE9" />
+  <rect x="810" y="270" width="140" height="140" fill="#18181A" />
+  <rect x="850" y="310" width="60" height="60" fill="#2347D6" />
+  <line x1="740" y1="560" x2="1040" y2="560" stroke="#DDD8CE" stroke-width="2" />
+  <rect x="740" y="592" width="180" height="18" fill="#8C8982" />
+  <text x="140" y="120" fill="#DDD8CE" font-family="monospace" font-size="22" letter-spacing="4">01 / MONOLITH TACTICS</text>
+</svg>

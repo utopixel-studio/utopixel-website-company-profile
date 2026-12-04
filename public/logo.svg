@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 88" fill="none" role="img" aria-label="Utopixel Studio">
+  <!-- UP Bauhaus Monogram -->
+  <g>
+    <path d="M20 0H44V56A12 12 0 0 1 20 56V0Z" fill="#18181A" />
+    <path d="M0 0H12V56A20 20 0 0 0 52 56V20H64V88H52V80.98A32 32 0 0 1 0 56V0Z" fill="#18181A" />
+    <path d="M52 0H76A32 32 0 0 1 76 64H64V52H76A20 20 0 0 0 76 12H52V0Z" fill="#18181A" />
+    <rect x="72" y="24" width="16" height="16" fill="#2347D6" />
+  </g>
+  <!-- Stacked Wordmark -->
+  <text
+    x="132"
+    y="40"
+    fill="#18181A"
+    font-family="'Space Grotesk', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif"
+    font-size="40"
+    font-weight="700"
+    letter-spacing="-0.03em"
+  >
+    Utopixel
+  </text>
+  <text
+    x="132"
+    y="78"
+    fill="#18181A"
+    font-family="'Space Grotesk', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif"
+    font-size="36"
+    font-weight="400"
+    letter-spacing="-0.01em"
+  >
+    Studio
+  </text>
+</svg>

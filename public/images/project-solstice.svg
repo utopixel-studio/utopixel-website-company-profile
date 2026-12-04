@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <rect width="1200" height="800" fill="#F2EFE9" />
+  <rect x="80" y="80" width="1040" height="640" fill="#FFFFFF" stroke="#18181A" stroke-width="2" />
+  <!-- Dashboard Wireframe Geometry -->
+  <rect x="80" y="80" width="260" height="640" fill="#F2EFE9" stroke="#DDD8CE" stroke-width="2" />
+  <rect x="128" y="140" width="164" height="24" fill="#18181A" />
+  <rect x="128" y="196" width="120" height="14" fill="#8C8982" />
+  <rect x="128" y="228" width="140" height="14" fill="#8C8982" />
+  <rect x="128" y="260" width="100" height="14" fill="#2347D6" />
+  <!-- Main Chart Curves -->
+  <line x1="400" y1="520" x2="1050" y2="520" stroke="#DDD8CE" stroke-width="2" />
+  <line x1="400" y1="380" x2="1050" y2="380" stroke="#DDD8CE" stroke-width="1.5" stroke-dasharray="6 6" />
+  <line x1="400" y1="240" x2="1050" y2="240" stroke="#DDD8CE" stroke-width="1.5" stroke-dasharray="6 6" />
+  <path d="M400 500L540 420L680 450L820 280L960 220L1050 180" stroke="#2347D6" stroke-width="10" stroke-linecap="square" />
+  <rect x="806" y="266" width="28" height="28" fill="#18181A" />
+  <rect x="946" y="206" width="28" height="28" fill="#2347D6" />
+  <rect x="400" y="572" width="180" height="80" fill="#F2EFE9" stroke="#DDD8CE" stroke-width="2" />
+  <rect x="615" y="572" width="180" height="80" fill="#F2EFE9" stroke="#DDD8CE" stroke-width="2" />
+  <rect x="830" y="572" width="220" height="80" fill="#18181A" />
+  <text x="400" y="146" fill="#18181A" font-family="monospace" font-size="22" letter-spacing="4">03 / SOLSTICE SYNTH</text>
+</svg>
